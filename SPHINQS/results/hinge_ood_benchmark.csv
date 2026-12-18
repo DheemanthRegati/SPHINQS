@@ -1,0 +1,401 @@
+Model,Type,PDB_ID,NLL_Loss,Dice_Score,True_Bounds_0_Idx,Pred_Bounds_0_Idx,Relaxed_Match_7res
+1D-CNN,Negative,1A3Y,0.2471,1.0,[],[],True
+1D-CNN,Positive,1A6P,29.5522,0.6667,"[[39, 48]]","[[40, 44]]",True
+1D-CNN,Positive,1A7B,27.8186,0.6667,"[[42, 51]]","[[43, 47]]",True
+1D-CNN,Negative,1IU9,0.0218,1.0,[],[],True
+1D-CNN,Negative,1K52,4.4415,0.0,[],"[[59, 60]]",False
+1D-CNN,Negative,1K53,4.1122,0.0,[],"[[59, 61]]",False
+1D-CNN,Negative,1KMZ,0.4869,1.0,[],[],True
+1D-CNN,Negative,1LR0,4.8059,0.0,[],"[[24, 29]]",False
+1D-CNN,Positive,1M6X,2487.7354,0.064,"[[108, 349]]","[[128, 135]]",True
+1D-CNN,Negative,1SN9,5.5541,0.0,[],"[[8, 11]]",False
+1D-CNN,Negative,1SNA,5.7521,0.0,[],"[[7, 9]]",False
+1D-CNN,Negative,1SNE,4.1558,0.0,[],"[[7, 9]]",False
+1D-CNN,Negative,1X91,5.3915,0.0,[],"[[123, 124]]",False
+1D-CNN,Negative,1XX4,0.6198,1.0,[],[],True
+1D-CNN,Negative,2HLV,2.3995,0.0,[],"[[122, 124]]",False
+1D-CNN,Negative,2KIU,0.7564,1.0,[],[],True
+1D-CNN,Negative,2LEP,0.6753,1.0,[],[],True
+1D-CNN,Negative,2LFJ,33.3958,0.0,[],"[[14, 22]]",False
+1D-CNN,Negative,2M5H,1.4567,1.0,[],[],True
+1D-CNN,Positive,2MJA,13.4024,0.0,"[[30, 34]]",[],False
+1D-CNN,Negative,2RP3,12.9185,0.0,[],"[[48, 53], [88, 90]]",False
+1D-CNN,Negative,3BCM,34.3582,0.0,[],"[[14, 22]]",False
+1D-CNN,Positive,3CYZ,144.0788,0.0,"[[11, 25]]",[],False
+1D-CNN,Positive,3CZ0,144.0788,0.0,"[[11, 25]]",[],False
+1D-CNN,Positive,3CZ1,144.0788,0.0,"[[11, 25]]",[],False
+1D-CNN,Negative,3CZZ,12.9185,0.0,[],"[[48, 53], [88, 90]]",False
+1D-CNN,Negative,3D73,0.5922,1.0,[],[],True
+1D-CNN,Negative,3D74,0.5922,1.0,[],[],True
+1D-CNN,Negative,3D75,0.5836,1.0,[],[],True
+1D-CNN,Negative,3D76,0.5836,1.0,[],[],True
+1D-CNN,Negative,3D77,0.5836,1.0,[],[],True
+1D-CNN,Negative,3D78,0.5836,1.0,[],[],True
+1D-CNN,Positive,3ENT,656.2361,0.0,"[[13, 64]]",[],False
+1D-CNN,Negative,3GAX,12.0033,0.0,[],"[[55, 58]]",False
+1D-CNN,Positive,3IWM,95.3039,0.0,"[[213, 224]]","[[118, 119]]",False
+1D-CNN,Positive,3JVB,70.9899,0.1176,"[[49, 63]]","[[26, 26], [57, 57]]",True
+1D-CNN,Positive,3JW6,87.3906,0.0,"[[49, 63]]",[],False
+1D-CNN,Positive,3K55,211.23,0.0,"[[284, 294]]",[],False
+1D-CNN,Positive,3LMN,27.4745,0.0,"[[119, 127]]","[[49, 50], [111, 111]]",False
+1D-CNN,Negative,3NX0,12.2282,0.0,[],"[[55, 58]]",False
+1D-CNN,Positive,3QRD,17.6575,0.7273,"[[53, 59]]","[[55, 58]]",True
+1D-CNN,Positive,3S0C,41.5977,0.0,"[[187, 195]]","[[196, 198], [200, 201]]",True
+1D-CNN,Positive,3S1U,41.5977,0.0,"[[187, 195]]","[[196, 198], [200, 201]]",True
+1D-CNN,Positive,3S1V,6.226,0.6667,"[[195, 198]]","[[196, 198], [200, 201]]",True
+1D-CNN,Positive,3S1W,17.7614,0.4,"[[193, 197]]","[[196, 198], [200, 201]]",True
+1D-CNN,Positive,3S1X,12.2637,0.4444,"[[194, 197]]","[[196, 198], [200, 201]]",True
+1D-CNN,Positive,3UX3,43.9166,0.0,"[[89, 97]]","[[24, 25]]",False
+1D-CNN,Positive,3VYM,64.1802,0.0,"[[17, 25]]",[],False
+1D-CNN,Positive,3WY7,91.1132,0.0,"[[48, 57]]",[],False
+1D-CNN,Positive,3WYO,39.1956,0.0,"[[74, 84]]","[[61, 63], [71, 71]]",True
+1D-CNN,Positive,3X15,72.9812,0.0,"[[45, 55]]",[],False
+1D-CNN,Positive,3X39,70.7534,0.0,"[[16, 23]]",[],False
+1D-CNN,Positive,4AZM,33.4079,0.0,"[[58, 64]]","[[41, 43], [106, 106]]",False
+1D-CNN,Positive,4AZR,8.8477,0.5,"[[61, 64]]","[[40, 43], [62, 64], [106, 106]]",True
+1D-CNN,Positive,4CMZ,63.9799,0.0,"[[58, 63]]",[],False
+1D-CNN,Positive,4CN0,61.4555,0.0,"[[58, 63]]",[],False
+1D-CNN,Positive,4D60,92.3082,0.0,"[[60, 70]]","[[19, 19]]",False
+1D-CNN,Positive,4E5R,16.1825,0.6667,"[[30, 35]]","[[31, 33]]",True
+1D-CNN,Positive,4ETY,41.406,0.0,"[[12, 16]]",[],False
+1D-CNN,Positive,4FIP,109.191,0.0,"[[129, 150]]",[],False
+1D-CNN,Positive,4FJC,107.2944,0.0,"[[128, 150]]",[],False
+1D-CNN,Positive,4G9O,461.9105,0.1739,"[[186, 247]]","[[242, 248]]",True
+1D-CNN,Positive,4GAD,463.3849,0.0923,"[[186, 247]]","[[243, 245]]",True
+1D-CNN,Positive,4HOB,46.5149,0.0,"[[53, 61]]",[],False
+1D-CNN,Positive,4IJ7,40.6415,0.0,"[[147, 154]]","[[24, 26], [145, 145]]",True
+1D-CNN,Positive,4JZ3,5.6715,0.8889,"[[29, 36]]","[[28, 37]]",True
+1D-CNN,Negative,4JZ4,26.4912,0.0,[],"[[28, 37]]",False
+1D-CNN,Negative,4KL5,2.882,0.0,[],"[[100, 101]]",False
+1D-CNN,Positive,4KL6,21.7909,0.0,"[[96, 100]]",[],False
+1D-CNN,Positive,4KXH,11.7768,0.8235,"[[12, 20]]","[[11, 18]]",True
+1D-CNN,Positive,4KYN,1243.2827,0.0533,"[[9, 154]]","[[24, 26], [145, 145]]",True
+1D-CNN,Positive,4L1C,82.8332,0.0,"[[19, 27]]",[],False
+1D-CNN,Positive,4LE9,361.0342,0.2154,"[[26, 77]]","[[16, 21], [45, 50], [54, 54]]",True
+1D-CNN,Positive,4ML1,63.695,0.0,"[[53, 61]]","[[204, 206]]",False
+1D-CNN,Positive,4ML6,63.695,0.0,"[[53, 61]]","[[204, 206]]",False
+1D-CNN,Positive,4MLY,180.4217,0.0,"[[38, 61]]","[[204, 206]]",False
+1D-CNN,Positive,4N4C,65.9524,0.0,"[[109, 113]]","[[14, 22]]",False
+1D-CNN,Positive,4NDK,7.995,0.9091,"[[59, 64]]","[[60, 64]]",True
+1D-CNN,Positive,4OML,10.4509,0.7,"[[48, 54]]","[[18, 20], [45, 54]]",True
+1D-CNN,Positive,4OMM,8.4974,0.7368,"[[48, 54]]","[[19, 20], [45, 54]]",True
+1D-CNN,Positive,4OMN,13.2337,0.6364,"[[48, 54]]","[[16, 20], [45, 54]]",True
+1D-CNN,Negative,4OMO,25.7977,0.0,[],"[[28, 37]]",False
+1D-CNN,Positive,4OMP,8.8992,0.7,"[[48, 54]]","[[18, 20], [45, 54]]",True
+1D-CNN,Positive,4OMQ,8.657,0.7368,"[[48, 54]]","[[19, 20], [45, 54]]",True
+1D-CNN,Positive,4P2M,102.4673,0.0,"[[146, 156]]",[],False
+1D-CNN,Positive,4P2X,96.9164,0.0,"[[169, 179]]",[],False
+1D-CNN,Positive,4PRS,3.5338,0.5714,"[[210, 214]]","[[212, 213]]",True
+1D-CNN,Positive,4PSH,3.5338,0.5714,"[[210, 214]]","[[212, 213]]",True
+1D-CNN,Positive,4RYT,21.4863,0.75,"[[239, 247]]","[[242, 248]]",True
+1D-CNN,Positive,4RYU,33.5823,0.625,"[[238, 246]]","[[242, 248]]",True
+1D-CNN,Positive,4S26,92.8523,0.0,"[[495, 510]]","[[450, 452]]",False
+1D-CNN,Positive,4S27,92.8523,0.0,"[[495, 510]]","[[450, 452]]",False
+1D-CNN,Positive,4S28,92.8523,0.0,"[[495, 510]]","[[450, 452]]",False
+1D-CNN,Positive,4U17,34.6132,0.0,"[[69, 76]]",[],False
+1D-CNN,Positive,4XEP,19.4508,0.75,"[[239, 247]]","[[242, 248]]",True
+1D-CNN,Positive,4XER,19.4508,0.75,"[[239, 247]]","[[242, 248]]",True
+1D-CNN,Positive,4XGB,29.9481,0.625,"[[238, 246]]","[[242, 248]]",True
+1D-CNN,Positive,4XGP,19.4508,0.75,"[[239, 247]]","[[242, 248]]",True
+1D-CNN,Positive,4XH8,24.9956,0.3636,"[[239, 244]]","[[243, 247]]",True
+1D-CNN,Positive,4XJ7,21.4863,0.75,"[[239, 247]]","[[242, 248]]",True
+1D-CNN,Positive,4ZCB,22.9047,0.0,"[[53, 59]]",[],False
+1D-CNN,Negative,4ZGU,1.9966,1.0,[],[],True
+1D-CNN,Positive,4ZH9,34.9968,0.0,"[[52, 59]]","[[36, 36]]",False
+1D-CNN,Positive,4ZID,84.9346,0.0,"[[13, 23]]",[],False
+1D-CNN,Negative,4ZJ0,1.935,1.0,[],[],True
+1D-CNN,Positive,4ZN8,37.1011,0.0,"[[30, 35]]","[[17, 21]]",False
+1D-CNN,Positive,4ZR2,46.4844,0.0,"[[52, 62]]",[],False
+1D-CNN,Positive,5AUR,52.985,0.0,"[[20, 28]]",[],False
+1D-CNN,Positive,5AUS,94.0352,0.0,"[[57, 63]]",[],False
+1D-CNN,Positive,5D9H,514.2007,0.0,"[[178, 209]]","[[173, 173], [297, 297]]",True
+1D-CNN,Positive,5DBX,543.2698,0.1633,"[[161, 202]]","[[166, 169], [290, 290], [302, 303]]",True
+1D-CNN,Negative,5DG4,2.2238,1.0,[],[],True
+1D-CNN,Positive,5FEA,77.5382,0.0,"[[60, 63]]",[],False
+1D-CNN,Positive,5I11,0.8157,1.0,"[[28, 37]]","[[28, 37]]",True
+1D-CNN,Positive,5LNP,107.2129,0.0,"[[30, 38]]",[],False
+1D-CNN,Negative,5MQH,1.5668,1.0,[],[],True
+1D-CNN,Positive,5SUY,107.2129,0.0,"[[30, 38]]",[],False
+1D-CNN,Positive,5SUZ,97.345,0.0,"[[30, 38]]",[],False
+1D-CNN,Positive,5U6G,52.94,0.0,"[[51, 60]]",[],False
+1D-CNN,Positive,5VMD,16.2446,0.0,"[[56, 60]]",[],False
+1D-CNN,Positive,5XEC,102.0912,0.0,"[[14, 24]]",[],False
+1D-CNN,Positive,5XED,103.14,0.0,"[[14, 24]]",[],False
+1D-CNN,Positive,5XFU,50.9008,0.0,"[[44, 52]]","[[27, 31], [88, 90]]",False
+1D-CNN,Positive,5Y28,60.5502,0.0,"[[26, 34]]","[[158, 158], [186, 187]]",False
+1D-CNN,Negative,5YCT,6.6285,0.0,[],"[[94, 96]]",False
+1D-CNN,Positive,5YCU,21.7758,0.375,"[[46, 51]]","[[30, 31], [44, 48], [88, 90]]",True
+1D-CNN,Positive,5YCW,331.2126,0.0889,"[[46, 81]]","[[30, 31], [44, 47], [88, 90]]",True
+1D-CNN,Positive,5ZYO,3.2217,1.0,"[[50, 56]]","[[50, 56]]",True
+1D-CNN,Negative,6AIS,0.4425,1.0,[],[],True
+1D-CNN,Positive,6FK0,11.2807,0.6667,"[[53, 58]]","[[54, 56]]",True
+1D-CNN,Negative,6GGP,0.2674,1.0,[],[],True
+1D-CNN,Negative,6GGV,0.5624,1.0,[],[],True
+1D-CNN,Negative,6ICS,0.4413,1.0,[],[],True
+1D-CNN,Positive,6IWJ,32.8385,0.0,"[[32, 37]]",[],False
+1D-CNN,Positive,6J52,82.2184,0.0,"[[45, 53]]","[[85, 86]]",False
+1D-CNN,Positive,6K7C,24.6233,0.4,"[[15, 22]]","[[19, 20]]",True
+1D-CNN,Negative,6KWJ,0.6371,1.0,[],[],True
+1D-CNN,Negative,6KWU,0.6129,1.0,[],[],True
+1D-CNN,Negative,6KWV,0.512,1.0,[],[],True
+1D-CNN,Positive,6L1V,81.2779,0.0,"[[33, 41]]",[],False
+1D-CNN,Positive,6LES,52.8131,0.0,"[[171, 175]]",[],False
+1D-CNN,Positive,6LF3,72.0471,0.0,"[[171, 177]]",[],False
+1D-CNN,Negative,6LS8,8.095,0.0,[],"[[69, 71], [82, 82]]",False
+1D-CNN,Positive,6LTL,56.5092,0.0,"[[95, 99]]","[[67, 71], [80, 81]]",False
+1D-CNN,Positive,6LTM,56.1485,0.0,"[[95, 99]]","[[69, 71], [82, 82]]",False
+1D-CNN,Positive,6MNF,37.6218,0.1667,"[[116, 122]]","[[122, 126]]",True
+1D-CNN,Positive,6MSY,61.2354,0.1818,"[[126, 131]]","[[122, 126]]",True
+1D-CNN,Positive,6QKY,91.489,0.0,"[[56, 61]]",[],False
+1D-CNN,Positive,6SIB,38.9953,0.0,"[[25, 28]]",[],False
+1D-CNN,Negative,6SVF,0.6841,1.0,[],[],True
+1D-CNN,Positive,6TP9,134.4293,0.0,"[[20, 39]]",[],False
+1D-CNN,Positive,6YR3,17.2685,0.4,"[[193, 197]]","[[196, 198], [200, 201]]",True
+1D-CNN,Positive,6YRE,17.3526,0.4,"[[193, 197]]","[[196, 198], [200, 201]]",True
+1D-CNN,Positive,6YRH,17.3526,0.4,"[[193, 197]]","[[196, 198], [200, 201]]",True
+1D-CNN,Positive,6YRM,21.8011,0.3636,"[[192, 197]]","[[196, 198], [200, 201]]",True
+1D-CNN,Positive,6YRT,21.9581,0.3636,"[[192, 197]]","[[196, 198], [200, 201]]",True
+1D-CNN,Positive,6YS0,17.1273,0.4,"[[193, 197]]","[[196, 198], [200, 201]]",True
+1D-CNN,Negative,7C10,7.0468,0.0,[],"[[50, 53]]",False
+1D-CNN,Positive,7C12,74.1289,0.0,"[[13, 17]]","[[50, 53]]",False
+1D-CNN,Positive,7C13,37.9723,0.0,"[[122, 127]]","[[51, 52]]",False
+1D-CNN,Positive,7FDD,28.6178,0.0,"[[171, 175]]",[],False
+1D-CNN,Positive,7O6T,19.8283,0.0,"[[32, 35]]",[],False
+1D-CNN,Positive,7O6U,17.7984,0.0,"[[31, 34]]",[],False
+1D-CNN,Positive,7OQV,26.8014,0.0,"[[34, 37]]",[],False
+1D-CNN,Positive,7OR6,27.3989,0.2105,"[[12, 20]]","[[10, 10], [14, 15], [25, 27], [31, 32], [82, 83]]",True
+1D-CNN,Positive,7ORD,27.3989,0.2105,"[[12, 20]]","[[10, 10], [14, 15], [25, 27], [31, 32], [82, 83]]",True
+1D-CNN,Positive,7OS9,51.0913,0.1538,"[[55, 66]]","[[64, 64]]",True
+1D-CNN,Positive,7P3V,85.5013,0.0,"[[182, 186]]",[],False
+1D-CNN,Positive,7P8C,49.8596,0.0,"[[103, 111]]","[[98, 98]]",True
+1D-CNN,Positive,7P8D,50.0892,0.0,"[[103, 111]]","[[98, 98]]",True
+1D-CNN,Negative,7PVQ,5.4611,0.0,[],"[[36, 37]]",False
+1D-CNN,Negative,7PVS,5.4611,0.0,[],"[[36, 37]]",False
+1D-CNN,Negative,7PVV,4.4268,0.0,[],"[[36, 37], [43, 43]]",False
+1D-CNN,Positive,7PVW,8.7888,0.6667,"[[29, 35]]","[[27, 32], [35, 36]]",True
+1D-CNN,Negative,7PVY,22.9201,0.0,[],"[[28, 37]]",False
+1D-CNN,Positive,7PVZ,11.8152,0.6667,"[[29, 33]]","[[28, 37]]",True
+1D-CNN,Negative,7PW0,20.3167,0.0,[],"[[27, 36]]",False
+1D-CNN,Negative,7PW2,6.3561,0.0,[],"[[33, 34], [37, 38], [44, 44]]",False
+1D-CNN,Negative,7QSP,0.5425,1.0,[],[],True
+1D-CNN,Positive,7QSQ,39.6183,0.0,"[[104, 112]]","[[120, 120]]",False
+1D-CNN,Positive,7QVB,70.0055,0.0,"[[99, 113]]",[],False
+1D-CNN,Positive,8H0H,82.3078,0.0,"[[117, 126]]",[],False
+1D-CNN,Positive,8H2D,48.6342,0.0,"[[113, 119]]",[],False
+1D-CNN,Positive,8KAD,30.3571,0.0,"[[96, 104]]",[],False
+1D-CNN,Negative,8TM8,7.7716,0.0,[],"[[27, 31]]",False
+1D-CNN,Positive,9C11,51.7032,0.2857,"[[14, 20]]","[[9, 15]]",True
+1D-CNN,Positive,9DSB,73.5158,0.0,"[[20, 25]]",[],False
+1D-CNN,Positive,9FQ1,15.1506,0.6667,"[[135, 140]]","[[36, 37], [135, 138]]",True
+1D-CNN,Positive,9KL7,38.0671,0.0,"[[41, 51]]",[],False
+1D-CNN,Positive,9KLS,30.9341,0.4286,"[[41, 51]]","[[49, 51]]",True
+1D-CNN,Positive,9KLT,18.4786,0.3333,"[[41, 50]]","[[48, 49]]",True
+1D-CNN,Positive,9KLU,21.7399,0.5455,"[[21, 31]]","[[20, 26], [48, 51]]",True
+1D-CNN,Positive,9MYK,38.7778,0.25,"[[45, 53]]","[[27, 31], [46, 47]]",True
+1D-CNN,Negative,9SV1,0.4761,1.0,[],[],True
+1D-CNN,Positive,9SV2,57.9647,0.0,"[[77, 85]]",[],False
+1D-CNN,Positive,9THX,34.9214,0.0,"[[124, 130]]",[],False
+1D-CNN,Positive,9TIA,27.2476,0.0,"[[127, 131]]",[],False
+1D-CNN,Positive,9ZMY,61.8324,0.0,"[[45, 50]]",[],False
+1D-CNN,Positive,9ZMZ,90.6857,0.0,"[[32, 40]]",[],False
+1D-CNN,Positive,9ZN0,81.4709,0.0,"[[39, 47]]",[],False
+BiLSTM,Negative,1A3Y,5.3013,1.0,[],[],True
+BiLSTM,Positive,1A6P,14.9012,0.6667,"[[39, 48]]","[[40, 44]]",True
+BiLSTM,Positive,1A7B,14.2207,0.6667,"[[42, 51]]","[[43, 47]]",True
+BiLSTM,Negative,1IU9,0.6813,1.0,[],[],True
+BiLSTM,Negative,1K52,1.5789,1.0,[],[],True
+BiLSTM,Negative,1K53,1.2753,1.0,[],[],True
+BiLSTM,Negative,1KMZ,1.9654,1.0,[],[],True
+BiLSTM,Negative,1LR0,2.4309,1.0,[],[],True
+BiLSTM,Positive,1M6X,1548.0472,0.064,"[[108, 349]]","[[129, 136]]",True
+BiLSTM,Negative,1SN9,0.4186,1.0,[],[],True
+BiLSTM,Negative,1SNA,0.3872,1.0,[],[],True
+BiLSTM,Negative,1SNE,0.304,1.0,[],[],True
+BiLSTM,Negative,1X91,1.7686,1.0,[],[],True
+BiLSTM,Negative,1XX4,2.1264,1.0,[],[],True
+BiLSTM,Negative,2HLV,3.8439,0.0,[],"[[122, 124]]",False
+BiLSTM,Negative,2KIU,0.835,1.0,[],[],True
+BiLSTM,Negative,2LEP,5.6045,0.0,[],"[[64, 68]]",False
+BiLSTM,Negative,2LFJ,12.2315,0.0,[],"[[15, 21]]",False
+BiLSTM,Negative,2M5H,0.1234,1.0,[],[],True
+BiLSTM,Positive,2MJA,26.5029,0.0,"[[30, 34]]","[[64, 68]]",False
+BiLSTM,Negative,2RP3,13.4893,0.0,[],"[[49, 53], [86, 89]]",False
+BiLSTM,Negative,3BCM,11.8433,0.0,[],"[[15, 21]]",False
+BiLSTM,Positive,3CYZ,109.1861,0.0,"[[11, 25]]","[[72, 81]]",False
+BiLSTM,Positive,3CZ0,109.1861,0.0,"[[11, 25]]","[[72, 81]]",False
+BiLSTM,Positive,3CZ1,109.1861,0.0,"[[11, 25]]","[[72, 81]]",False
+BiLSTM,Negative,3CZZ,13.4893,0.0,[],"[[49, 53], [86, 89]]",False
+BiLSTM,Negative,3D73,18.7582,0.0,[],"[[72, 81]]",False
+BiLSTM,Negative,3D74,18.7582,0.0,[],"[[72, 81]]",False
+BiLSTM,Negative,3D75,19.0959,0.0,[],"[[72, 81]]",False
+BiLSTM,Negative,3D76,19.0959,0.0,[],"[[72, 81]]",False
+BiLSTM,Negative,3D77,19.0959,0.0,[],"[[72, 81]]",False
+BiLSTM,Negative,3D78,19.0959,0.0,[],"[[72, 81]]",False
+BiLSTM,Positive,3ENT,345.6163,0.0,"[[13, 64]]",[],False
+BiLSTM,Negative,3GAX,7.8049,0.0,[],"[[55, 59]]",False
+BiLSTM,Positive,3IWM,79.6595,0.0,"[[213, 224]]",[],False
+BiLSTM,Positive,3JVB,54.2024,0.0,"[[49, 63]]",[],False
+BiLSTM,Positive,3JW6,61.8083,0.0,"[[49, 63]]",[],False
+BiLSTM,Positive,3K55,86.8815,0.0,"[[284, 294]]",[],False
+BiLSTM,Positive,3LMN,22.4207,0.0,"[[119, 127]]","[[52, 57], [110, 115]]",True
+BiLSTM,Negative,3NX0,7.5119,0.0,[],"[[55, 59]]",False
+BiLSTM,Positive,3QRD,4.9019,0.8333,"[[53, 59]]","[[55, 59]]",True
+BiLSTM,Positive,3S0C,50.4171,0.1176,"[[187, 195]]","[[195, 202]]",True
+BiLSTM,Positive,3S1U,50.4171,0.1176,"[[187, 195]]","[[195, 202]]",True
+BiLSTM,Positive,3S1V,8.8159,0.6667,"[[195, 198]]","[[195, 202]]",True
+BiLSTM,Positive,3S1W,15.267,0.3333,"[[193, 197]]","[[196, 202]]",True
+BiLSTM,Positive,3S1X,12.3786,0.5,"[[194, 197]]","[[195, 202]]",True
+BiLSTM,Positive,3UX3,56.738,0.0,"[[89, 97]]",[],False
+BiLSTM,Positive,3VYM,12.2469,0.0,"[[17, 25]]",[],False
+BiLSTM,Positive,3WY7,44.4088,0.0,"[[48, 57]]","[[129, 131]]",False
+BiLSTM,Positive,3WYO,51.3578,0.0,"[[74, 84]]","[[66, 73]]",True
+BiLSTM,Positive,3X15,70.4438,0.0,"[[45, 55]]","[[59, 74]]",True
+BiLSTM,Positive,3X39,11.4605,0.0,"[[16, 23]]",[],False
+BiLSTM,Positive,4AZM,40.451,0.0,"[[58, 64]]",[],False
+BiLSTM,Positive,4AZR,21.2754,0.0,"[[61, 64]]",[],False
+BiLSTM,Positive,4CMZ,20.8919,0.0,"[[58, 63]]",[],False
+BiLSTM,Positive,4CN0,27.9916,0.0,"[[58, 63]]",[],False
+BiLSTM,Positive,4D60,91.0633,0.0,"[[60, 70]]","[[26, 34]]",False
+BiLSTM,Positive,4E5R,9.2199,0.0,"[[30, 35]]",[],False
+BiLSTM,Positive,4ETY,24.4762,0.0,"[[12, 16]]",[],False
+BiLSTM,Positive,4FIP,63.5551,0.5333,"[[129, 150]]","[[132, 139]]",True
+BiLSTM,Positive,4FJC,63.3911,0.6061,"[[128, 150]]","[[131, 140]]",True
+BiLSTM,Positive,4G9O,344.9134,0.1667,"[[186, 247]]","[[242, 251]]",True
+BiLSTM,Positive,4GAD,341.5347,0.1714,"[[186, 247]]","[[242, 249]]",True
+BiLSTM,Positive,4HOB,23.6549,0.0,"[[53, 61]]",[],False
+BiLSTM,Positive,4IJ7,50.8485,0.0,"[[147, 154]]","[[17, 25]]",False
+BiLSTM,Positive,4JZ3,3.109,0.9412,"[[29, 36]]","[[29, 37]]",True
+BiLSTM,Negative,4JZ4,17.7334,0.0,[],"[[29, 37]]",False
+BiLSTM,Negative,4KL5,0.1212,1.0,[],[],True
+BiLSTM,Positive,4KL6,27.6334,0.0,"[[96, 100]]",[],False
+BiLSTM,Positive,4KXH,8.7465,0.8,"[[12, 20]]","[[12, 17]]",True
+BiLSTM,Positive,4KYN,870.4109,0.1161,"[[9, 154]]","[[17, 25]]",True
+BiLSTM,Positive,4L1C,19.3024,0.0,"[[19, 27]]",[],False
+BiLSTM,Positive,4LE9,248.4452,0.2373,"[[26, 77]]","[[47, 53]]",True
+BiLSTM,Positive,4ML1,52.765,0.0,"[[53, 61]]",[],False
+BiLSTM,Positive,4ML6,52.765,0.0,"[[53, 61]]",[],False
+BiLSTM,Positive,4MLY,160.03,0.0,"[[38, 61]]",[],False
+BiLSTM,Positive,4N4C,43.7753,0.0,"[[109, 113]]","[[14, 22]]",False
+BiLSTM,Positive,4NDK,10.96,0.7143,"[[59, 64]]","[[60, 67]]",True
+BiLSTM,Positive,4OML,3.6374,0.9333,"[[48, 54]]","[[47, 54]]",True
+BiLSTM,Positive,4OMM,3.4605,0.8571,"[[48, 54]]","[[47, 53]]",True
+BiLSTM,Positive,4OMN,3.7098,0.8571,"[[48, 54]]","[[47, 53]]",True
+BiLSTM,Negative,4OMO,17.1356,0.0,[],"[[29, 37]]",False
+BiLSTM,Positive,4OMP,4.111,0.8571,"[[48, 54]]","[[47, 53]]",True
+BiLSTM,Positive,4OMQ,3.6237,0.8571,"[[48, 54]]","[[47, 53]]",True
+BiLSTM,Positive,4P2M,59.6777,0.0,"[[146, 156]]",[],False
+BiLSTM,Positive,4P2X,57.5297,0.0,"[[169, 179]]",[],False
+BiLSTM,Positive,4PRS,18.6891,0.3333,"[[210, 214]]","[[213, 219]]",True
+BiLSTM,Positive,4PSH,18.6891,0.3333,"[[210, 214]]","[[213, 219]]",True
+BiLSTM,Positive,4RYT,11.2034,0.6667,"[[239, 247]]","[[242, 250]]",True
+BiLSTM,Positive,4RYU,17.3569,0.5556,"[[238, 246]]","[[242, 250]]",True
+BiLSTM,Positive,4S26,121.0747,0.0,"[[495, 510]]","[[152, 161], [448, 461]]",False
+BiLSTM,Positive,4S27,121.0747,0.0,"[[495, 510]]","[[152, 161], [448, 461]]",False
+BiLSTM,Positive,4S28,121.0747,0.0,"[[495, 510]]","[[152, 161], [448, 461]]",False
+BiLSTM,Positive,4U17,28.2497,0.0,"[[69, 76]]",[],False
+BiLSTM,Positive,4XEP,11.0107,0.6667,"[[239, 247]]","[[242, 250]]",True
+BiLSTM,Positive,4XER,11.0107,0.6667,"[[239, 247]]","[[242, 250]]",True
+BiLSTM,Positive,4XGB,17.0123,0.5556,"[[238, 246]]","[[242, 250]]",True
+BiLSTM,Positive,4XGP,11.0107,0.6667,"[[239, 247]]","[[242, 250]]",True
+BiLSTM,Positive,4XH8,15.0083,0.4286,"[[239, 244]]","[[242, 249]]",True
+BiLSTM,Positive,4XJ7,11.2034,0.6667,"[[239, 247]]","[[242, 250]]",True
+BiLSTM,Positive,4ZCB,25.8584,0.0,"[[53, 59]]",[],False
+BiLSTM,Negative,4ZGU,0.6267,1.0,[],[],True
+BiLSTM,Positive,4ZH9,33.3975,0.0,"[[52, 59]]",[],False
+BiLSTM,Positive,4ZID,11.8334,0.0,"[[13, 23]]",[],False
+BiLSTM,Negative,4ZJ0,0.5648,1.0,[],[],True
+BiLSTM,Positive,4ZN8,10.5352,0.0,"[[30, 35]]","[[19, 21]]",False
+BiLSTM,Positive,4ZR2,48.6355,0.0,"[[52, 62]]",[],False
+BiLSTM,Positive,5AUR,8.7811,0.7826,"[[20, 28]]","[[15, 28]]",True
+BiLSTM,Positive,5AUS,54.8333,0.0,"[[57, 63]]","[[15, 28]]",False
+BiLSTM,Positive,5D9H,216.294,0.0,"[[178, 209]]",[],False
+BiLSTM,Positive,5DBX,260.2571,0.0,"[[161, 202]]",[],False
+BiLSTM,Negative,5DG4,0.635,1.0,[],[],True
+BiLSTM,Positive,5FEA,42.88,0.0,"[[60, 63]]","[[15, 22]]",False
+BiLSTM,Positive,5I11,2.8128,0.9474,"[[28, 37]]","[[29, 37]]",True
+BiLSTM,Positive,5LNP,47.0914,0.0,"[[30, 38]]",[],False
+BiLSTM,Negative,5MQH,0.6239,1.0,[],[],True
+BiLSTM,Positive,5SUY,47.0914,0.0,"[[30, 38]]",[],False
+BiLSTM,Positive,5SUZ,46.2923,0.0,"[[30, 38]]",[],False
+BiLSTM,Positive,5U6G,48.7264,0.0,"[[51, 60]]",[],False
+BiLSTM,Positive,5VMD,29.4536,0.0,"[[56, 60]]",[],False
+BiLSTM,Positive,5XEC,20.2956,0.0,"[[14, 24]]",[],False
+BiLSTM,Positive,5XED,20.0779,0.0,"[[14, 24]]",[],False
+BiLSTM,Positive,5XFU,27.1739,0.0,"[[44, 52]]","[[86, 88]]",False
+BiLSTM,Positive,5Y28,48.7708,0.0,"[[26, 34]]","[[179, 189]]",False
+BiLSTM,Negative,5YCT,9.1427,0.0,[],"[[44, 48]]",False
+BiLSTM,Positive,5YCU,13.3823,0.4706,"[[46, 51]]","[[42, 49], [85, 87]]",True
+BiLSTM,Positive,5YCW,186.7249,0.1633,"[[46, 81]]","[[40, 49], [85, 87]]",True
+BiLSTM,Positive,5ZYO,16.1354,0.5217,"[[50, 56]]","[[50, 55], [76, 85]]",True
+BiLSTM,Negative,6AIS,6.4403,1.0,[],[],True
+BiLSTM,Positive,6FK0,4.4393,1.0,"[[53, 58]]","[[53, 58]]",True
+BiLSTM,Negative,6GGP,3.0964,1.0,[],[],True
+BiLSTM,Negative,6GGV,3.2648,1.0,[],[],True
+BiLSTM,Negative,6ICS,6.3555,1.0,[],[],True
+BiLSTM,Positive,6IWJ,19.8941,0.0,"[[32, 37]]",[],False
+BiLSTM,Positive,6J52,60.7535,0.0,"[[45, 53]]",[],False
+BiLSTM,Positive,6K7C,19.8007,0.0,"[[15, 22]]",[],False
+BiLSTM,Negative,6KWJ,6.2497,1.0,[],[],True
+BiLSTM,Negative,6KWU,7.7203,1.0,[],[],True
+BiLSTM,Negative,6KWV,7.1677,1.0,[],[],True
+BiLSTM,Positive,6L1V,44.6605,0.0,"[[33, 41]]",[],False
+BiLSTM,Positive,6LES,38.1307,0.0,"[[171, 175]]",[],False
+BiLSTM,Positive,6LF3,56.2584,0.0,"[[171, 177]]",[],False
+BiLSTM,Negative,6LS8,15.9429,0.0,[],"[[65, 77]]",False
+BiLSTM,Positive,6LTL,52.0085,0.0,"[[95, 99]]","[[61, 73]]",False
+BiLSTM,Positive,6LTM,50.2883,0.0,"[[95, 99]]","[[65, 77]]",False
+BiLSTM,Positive,6MNF,20.0011,0.1667,"[[116, 122]]","[[122, 126]]",True
+BiLSTM,Positive,6MSY,25.1014,0.0,"[[126, 131]]","[[122, 125]]",True
+BiLSTM,Positive,6QKY,46.2407,0.0,"[[56, 61]]",[],False
+BiLSTM,Positive,6SIB,5.7401,0.7273,"[[25, 28]]","[[25, 31]]",True
+BiLSTM,Negative,6SVF,6.7256,0.0,[],"[[91, 94]]",False
+BiLSTM,Positive,6TP9,98.2744,0.0,"[[20, 39]]","[[62, 66]]",False
+BiLSTM,Positive,6YR3,15.0897,0.4615,"[[193, 197]]","[[195, 202]]",True
+BiLSTM,Positive,6YRE,14.4188,0.4615,"[[193, 197]]","[[195, 202]]",True
+BiLSTM,Positive,6YRH,14.4188,0.4615,"[[193, 197]]","[[195, 202]]",True
+BiLSTM,Positive,6YRM,18.4495,0.4286,"[[192, 197]]","[[195, 202]]",True
+BiLSTM,Positive,6YRT,18.6299,0.4286,"[[192, 197]]","[[195, 202]]",True
+BiLSTM,Positive,6YS0,14.5745,0.4615,"[[193, 197]]","[[195, 202]]",True
+BiLSTM,Negative,7C10,0.8937,1.0,[],[],True
+BiLSTM,Positive,7C12,35.3516,0.0,"[[13, 17]]",[],False
+BiLSTM,Positive,7C13,33.6018,0.0,"[[122, 127]]",[],False
+BiLSTM,Positive,7FDD,29.6065,0.0,"[[171, 175]]",[],False
+BiLSTM,Positive,7O6T,14.6485,0.0,"[[32, 35]]",[],False
+BiLSTM,Positive,7O6U,12.7567,0.0,"[[31, 34]]","[[50, 53]]",False
+BiLSTM,Positive,7OQV,18.0251,0.0,"[[34, 37]]",[],False
+BiLSTM,Positive,7OR6,23.4937,0.0,"[[12, 20]]",[],False
+BiLSTM,Positive,7ORD,23.4937,0.0,"[[12, 20]]",[],False
+BiLSTM,Positive,7OS9,16.9814,0.5455,"[[55, 66]]","[[61, 66], [86, 89]]",True
+BiLSTM,Positive,7P3V,40.7493,0.0,"[[182, 186]]",[],False
+BiLSTM,Positive,7P8C,41.0552,0.1111,"[[103, 111]]","[[98, 103], [117, 119]]",True
+BiLSTM,Positive,7P8D,39.3395,0.1333,"[[103, 111]]","[[98, 103]]",True
+BiLSTM,Negative,7PVQ,6.2616,0.0,[],"[[31, 35]]",False
+BiLSTM,Negative,7PVS,6.2616,0.0,[],"[[31, 35]]",False
+BiLSTM,Negative,7PVV,5.7397,0.0,[],"[[31, 35]]",False
+BiLSTM,Positive,7PVW,4.1568,0.875,"[[29, 35]]","[[28, 36]]",True
+BiLSTM,Negative,7PVY,17.5042,0.0,[],"[[29, 37]]",False
+BiLSTM,Positive,7PVZ,8.9245,0.7143,"[[29, 33]]","[[29, 37]]",True
+BiLSTM,Negative,7PW0,18.8453,0.0,[],"[[28, 36]]",False
+BiLSTM,Negative,7PW2,11.2692,0.0,[],"[[30, 37]]",False
+BiLSTM,Negative,7QSP,13.8596,0.0,[],"[[110, 119]]",False
+BiLSTM,Positive,7QSQ,8.9402,0.0,"[[104, 112]]",[],False
+BiLSTM,Positive,7QVB,42.4213,0.0,"[[99, 113]]",[],False
+BiLSTM,Positive,8H0H,15.6394,0.5882,"[[117, 126]]","[[115, 121]]",True
+BiLSTM,Positive,8H2D,4.777,0.8571,"[[113, 119]]","[[114, 120]]",True
+BiLSTM,Positive,8KAD,32.9158,0.0,"[[96, 104]]",[],False
+BiLSTM,Negative,8TM8,2.3165,1.0,[],[],True
+BiLSTM,Positive,9C11,17.4814,0.0,"[[14, 20]]","[[10, 13]]",True
+BiLSTM,Positive,9DSB,30.0106,0.0,"[[20, 25]]",[],False
+BiLSTM,Positive,9FQ1,31.9989,0.24,"[[135, 140]]","[[26, 34], [138, 140], [221, 227]]",True
+BiLSTM,Positive,9KL7,8.9749,0.8421,"[[41, 51]]","[[43, 50]]",True
+BiLSTM,Positive,9KLS,8.5002,0.9524,"[[41, 51]]","[[42, 51]]",True
+BiLSTM,Positive,9KLT,9.0553,0.8889,"[[41, 50]]","[[42, 49]]",True
+BiLSTM,Positive,9KLU,13.6411,0.72,"[[21, 31]]","[[16, 29]]",True
+BiLSTM,Positive,9MYK,22.3795,0.0,"[[45, 53]]",[],False
+BiLSTM,Negative,9SV1,1.7283,1.0,[],[],True
+BiLSTM,Positive,9SV2,23.7441,0.0,"[[77, 85]]",[],False
+BiLSTM,Positive,9THX,61.1966,0.0,"[[124, 130]]","[[61, 71]]",False
+BiLSTM,Positive,9TIA,46.0772,0.0,"[[127, 131]]","[[61, 71]]",False
+BiLSTM,Positive,9ZMY,45.7536,0.0,"[[45, 50]]",[],False
+BiLSTM,Positive,9ZMZ,42.3471,0.0,"[[32, 40]]","[[72, 74]]",False
+BiLSTM,Positive,9ZN0,46.082,0.0,"[[39, 47]]",[],False

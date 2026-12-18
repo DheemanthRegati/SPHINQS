@@ -1,0 +1,4 @@
+Ensemble,Type,Models,Sensitivity (TPR),Specificity (TNR),Balanced_Acc
+Consensus (1D-CNN intersect BiLSTM),Intersection,1D-CNN + BiLSTM,37.67,75.93,56.8
+BiLSTM,Standalone,BiLSTM,43.84,51.85,47.84
+1D-CNN,Standalone,1D-CNN,44.52,50.0,47.26
