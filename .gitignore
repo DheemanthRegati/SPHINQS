@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+runs/
+*.pt
+*.pdb
+*.pdb.gz
+!weights/**/*.pth
+.DS_Store
+Thumbs.db

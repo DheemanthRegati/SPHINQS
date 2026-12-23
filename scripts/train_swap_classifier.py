@@ -2,7 +2,7 @@
 
 Reproduces the weighted fixed-config natural-split run:
     python scripts/train_swap_classifier.py --emb-dir /path/to/SaProt_650M \
-        --split natural --regime weighted \
+        --split-dir data/swap_classifier/splits \
         --config "arch=maxpool,lr=1e-4,dropout=0.3,conv_dim=128"
 """
 
@@ -209,7 +209,6 @@ def main() -> None:
         help="Directory containing train_split.txt, val_split.txt, test_split.txt.",
     )
     ap.add_argument("--out-dir", default=str(REPO_ROOT / "runs" / "swap_classifier"))
-    ap.add_argument("--regime", choices=["weighted", "balanced"], default="weighted")
     ap.add_argument("--cache-gb", type=float, default=40.0)
     ap.add_argument(
         "--config",
@@ -231,7 +230,7 @@ def main() -> None:
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    train_split = "train_balanced_split.txt" if args.regime == "balanced" else "train_split.txt"
+    train_split = "train_split.txt"
     tr_files, tr_miss = split_files(split_dir, emb_dir, train_split)
     va_files, va_miss = split_files(split_dir, emb_dir, "val_split.txt")
     te_files, te_miss = split_files(split_dir, emb_dir, "test_split.txt")
@@ -247,11 +246,7 @@ def main() -> None:
     )
     n_pos = int(tr_labels.sum())
     n_neg = len(tr_labels) - n_pos
-    pw = (
-        torch.tensor([1.0])
-        if args.regime == "balanced"
-        else torch.tensor([n_neg / n_pos], dtype=torch.float32)
-    ).to(device)
+    pw = torch.tensor([n_neg / n_pos], dtype=torch.float32).to(device)
     print(f"train pos/neg = {n_pos}/{n_neg} | pos_weight = {pw.item():.2f}")
 
     train_loader = loader_for(tr_files, shuffle=True, cached=tr_cache)
@@ -266,7 +261,7 @@ def main() -> None:
 
     best = None
     for i, cfg in enumerate(combos, 1):
-        ckpt = out_dir / f"_tmp_{args.regime}_{i}.pth"
+        ckpt = out_dir / f"_tmp_{i}.pth"
         t0 = time.time()
         auprc, epoch = train_one(cfg, train_loader, val_loader, pw, device, ckpt)
         print(f"[{i}/{len(combos)}] {cfg} val_auprc={auprc:.4f} ep={epoch} ({(time.time()-t0)/60:.1f}m)")
@@ -278,7 +273,7 @@ def main() -> None:
             ckpt.unlink(missing_ok=True)
 
     _, ckpt, cfg = best
-    final_ckpt = out_dir / f"saprot_{args.regime}_cnn_best.pth"
+    final_ckpt = out_dir / "saprot_weighted_cnn_best.pth"
     ckpt.replace(final_ckpt)
 
     model = SwapCNN(

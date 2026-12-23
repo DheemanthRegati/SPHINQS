@@ -1,6 +1,5 @@
 """Stage 1: Binary 3D domain-swapping classifier (SwapCNN on SaProt 650M)."""
 
-import json
 from pathlib import Path
 from typing import Optional
 
@@ -11,9 +10,6 @@ import torch.nn as nn
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_SWAP_CKPT = (
     REPO_ROOT / "weights" / "swap_classifier" / "saprot_swap_cnn_natural.pth"
-)
-DEFAULT_RELIABILITY_JSON = (
-    REPO_ROOT / "weights" / "swap_classifier" / "saprot_swap_cnn_reliability.json"
 )
 DEFAULT_THRESHOLD = 0.5
 DEFAULT_MAX_MASKED_FRAC = 1.0
@@ -101,29 +97,6 @@ def load_swap_model(
     return model
 
 
-def load_platt_coef(
-    reliability_path: Path = DEFAULT_RELIABILITY_JSON,
-) -> Optional[tuple[float, float]]:
-    """Return (a, b) such that P = sigmoid(a * logit(raw) + b)."""
-    if not reliability_path.exists():
-        return None
-    data = json.loads(reliability_path.read_text(encoding="utf-8"))
-    coef = data.get("platt_coef")
-    return (float(coef["a"]), float(coef["b"])) if coef else None
-
-
-def calibrate_platt(
-    raw: np.ndarray, coef: Optional[tuple[float, float]]
-) -> np.ndarray:
-    """Map raw weighted scores to Platt-calibrated probabilities."""
-    if coef is None:
-        return np.full_like(raw, np.nan, dtype=float)
-    a, b = coef
-    eps = 1e-6
-    q = np.clip(raw, eps, 1.0 - eps)
-    return 1.0 / (1.0 + np.exp(-(a * np.log(q / (1.0 - q)) + b)))
-
-
 def masked_fraction(rec: dict, emb: torch.Tensor) -> Optional[float]:
     """Compute fraction of residues whose 3Di token was pLDDT-masked."""
     n = rec.get("n_masked")
@@ -140,10 +113,15 @@ def predict_swap(
     device: torch.device,
     threshold: float = DEFAULT_THRESHOLD,
     max_masked_frac: float = DEFAULT_MAX_MASKED_FRAC,
-    platt_coef: Optional[tuple[float, float]] = None,
     batch_size: int = 16,
 ) -> list[dict]:
-    """Score SaProt embeddings and return raw scores, calibrated probs, and calls."""
+    """Score SaProt embeddings and return raw sigmoid scores and calls.
+
+    The score is the network's sigmoid output, as published. It is trained with
+    pos_weight = 38.69, so it is NOT a calibrated probability: on the natural
+    test split a threshold of 0.5 gives recall 0.6872 at precision 0.1239. Read
+    it as a ranking score and pick a threshold for the cost you care about.
+    """
     if not records:
         return []
 
@@ -169,9 +147,8 @@ def predict_swap(
         for j, k in enumerate(idx):
             raw[k] = float(torch.sigmoid(logits[j]).cpu())
 
-    probs = calibrate_platt(raw, platt_coef)
     results = []
-    for seq_id, r, p, f in zip(ids, raw, probs, fracs):
+    for seq_id, r, f in zip(ids, raw, fracs):
         if f is not None and f >= max_masked_frac:
             call = "withheld_no_structure"
         else:
@@ -180,7 +157,6 @@ def predict_swap(
             {
                 "id": seq_id,
                 "raw_score": round(float(r), 6),
-                "calibrated_probability": None if np.isnan(p) else round(float(p), 6),
                 "masked_frac": None if f is None else round(float(f), 4),
                 "call": call,
             }

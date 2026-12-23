@@ -20,10 +20,8 @@ from .hinge_predictor import (
 )
 from .swap_classifier import (
     DEFAULT_MAX_MASKED_FRAC,
-    DEFAULT_RELIABILITY_JSON,
     DEFAULT_SWAP_CKPT,
     DEFAULT_THRESHOLD,
-    load_platt_coef,
     load_swap_model,
     predict_swap,
 )
@@ -44,7 +42,6 @@ def run_sphinqs_pipeline(
     max_masked_frac: float = DEFAULT_MAX_MASKED_FRAC,
     predict_all_hinges: bool = False,
     swap_ckpt: Path = DEFAULT_SWAP_CKPT,
-    reliability_json: Path = DEFAULT_RELIABILITY_JSON,
     cnn_ckpt: Path = DEFAULT_CNN_CKPT,
     bilstm_ckpt: Path = DEFAULT_BILSTM_CKPT,
     device: Optional[torch.device] = None,
@@ -65,7 +62,6 @@ def run_sphinqs_pipeline(
     if stage in ("both", "swap"):
         assert saprot_records is not None
         swap_model = load_swap_model(device, swap_ckpt)
-        platt_coef = load_platt_coef(reliability_json)
         ordered = [(k, saprot_records[k]) for k in saprot_records]
         swap_results = predict_swap(
             swap_model,
@@ -73,7 +69,6 @@ def run_sphinqs_pipeline(
             device,
             threshold=threshold,
             max_masked_frac=max_masked_frac,
-            platt_coef=platt_coef,
         )
         for res in swap_results:
             rows_by_id[res["id"]] = {
@@ -89,7 +84,6 @@ def run_sphinqs_pipeline(
             rows_by_id[seq_id] = {
                 "id": seq_id,
                 "raw_score": None,
-                "calibrated_probability": None,
                 "masked_frac": None,
                 "call": "not_run",
                 "hinge_status": "pending",

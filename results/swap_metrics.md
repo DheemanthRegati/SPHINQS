@@ -51,13 +51,4 @@ n = 208 | positives = 154 | negatives = 54 | prevalence = 0.7404
 |---|---|---|---|---|---|---|---|---|---|---|
 | **0.5** (used) | 0.5240 | 0.5222 | 0.7570 | 0.5260 | 0.6207 | +0.0390 | 81 | 26 | 73 | 28 |
 
-> **AUPRC here is not comparable to the test fold.** Its baseline is the
-> prevalence: 0.7404 on OOD against 0.0246 in-distribution, so a coin flip
-> "scores" 0.7404. Only ROC-AUC and balanced accuracy share a 0.500 chance
-> value in both settings.
->
-> A length-only baseline reaches ROC-AUC 0.620 on this set, beating the model.
-> The set's length-label relationship is inverted relative to training, and
-> every model tested against it lands at or below chance. That is a fact about
-> the benchmark, not about the model; it needs rebuilding with length-matched
-> strata before any number on it reads as generalisation.
+

@@ -140,9 +140,14 @@ def _fold_sequences_esmfold(
             pdb_paths[seq_id] = out_pdb
             continue
         if len(seq) > 1024:
-            raise ValueError(
-                f"{seq_id} length {len(seq)} exceeds ESMFold's 1024-residue ceiling."
+            # Skipped, not truncated: ESMFold's practical ceiling is 1024 and a
+            # truncated fold would give a 3Di string for a different molecule.
+            # The id is simply absent from the returned map; callers report it.
+            print(
+                f"  skipping {seq_id}: length {len(seq)} exceeds ESMFold's "
+                "1024-residue ceiling"
             )
+            continue
         tokenized = tokenizer([seq], return_tensors="pt", add_special_tokens=False)
         tokenized = {k: v.to(device) for k, v in tokenized.items()}
         with torch.inference_mode():
@@ -265,6 +270,8 @@ def generate_saprot_embeddings(
 
         os.chdir(tmpdir)
         for i, (seq_id, _) in enumerate(pending):
+            if seq_id not in pdb_map:
+                continue  # unfoldable (too long); reported by the caller
             combined, aa, n_masked, scale = _structural_sequence_from_pdb(
                 pdb_map[seq_id],
                 tmpdir,

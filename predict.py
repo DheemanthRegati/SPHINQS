@@ -174,28 +174,45 @@ def main() -> None:
         device=device,
     )
 
+    # Nothing may vanish silently: an input with no embedding (over ESMFold's
+    # 1024-residue ceiling, or absent from --saprot-dir) gets an explicit row.
+    scored = {r["id"] for r in rows}
+    for seq_id, seq in seq_list:
+        if seq_id not in scored:
+            rows.append(
+                {
+                    "id": seq_id,
+                    "raw_score": None,
+                    "masked_frac": None,
+                    "call": (
+                        "withheld_too_long"
+                        if len(seq) > 1024
+                        else "withheld_no_embedding"
+                    ),
+                    "hinge_status": "skipped",
+                    "hinge_bounds_1idx": "-",
+                    "hinge_bounds_0idx": "-",
+                    "hinge_sequences": "-",
+                }
+            )
+
     if not rows:
         raise SystemExit("No proteins processed.")
 
     w = max(len(r["id"]) for r in rows)
     print(
-        f"{'id':{w}s} {'raw':>8s} {'P(swap)':>9s} {'masked':>7s}  "
+        f"{'id':{w}s} {'raw':>8s} {'masked':>7s}  "
         f"{'call':22s} {'hinge_1idx':20s} hinge_status"
     )
     for r in rows:
         raw_s = f"{r['raw_score']:8.4f}" if r["raw_score"] is not None else f"{'-':>8s}"
-        p_s = (
-            f"{r['calibrated_probability']:9.4f}"
-            if r["calibrated_probability"] is not None
-            else f"{'-':>9s}"
-        )
         m_s = (
             f"{r['masked_frac']:7.1%}"
             if r["masked_frac"] is not None
             else f"{'-':>7s}"
         )
         print(
-            f"{r['id']:{w}s} {raw_s} {p_s} {m_s}  "
+            f"{r['id']:{w}s} {raw_s} {m_s}  "
             f"{r['call']:22s} {r['hinge_bounds_1idx']:20s} {r['hinge_status']}"
         )
 

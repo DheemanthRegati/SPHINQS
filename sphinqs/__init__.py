@@ -12,8 +12,6 @@ from .hinge_predictor import (
 from .pipeline import run_sphinqs_pipeline
 from .swap_classifier import (
     SwapCNN,
-    calibrate_platt,
-    load_platt_coef,
     load_swap_model,
     masked_fraction,
     predict_swap,
@@ -24,10 +22,8 @@ __all__ = [
     "HingeBiLSTM",
     "HingeCNN",
     "SwapCNN",
-    "calibrate_platt",
     "compute_propensity_tensor",
     "load_hinge_models",
-    "load_platt_coef",
     "load_swap_model",
     "mask_to_bounds",
     "masked_fraction",
